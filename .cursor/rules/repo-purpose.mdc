@@ -1,0 +1,24 @@
+---
+description: Repository purpose and content conventions
+alwaysApply: true
+---
+
+# Repository Purpose
+
+This repository is a personal learning blog. Each entry is a Markdown (`.md`) file that documents learning about a specific coding-related topic.
+
+## Post Structure
+
+Each post should include:
+
+- **Context**: What problem or concept is being explored
+- **Before**: Code or state *before* the concept/pattern was applied
+- **After**: Code or state *after* applying it, with an explanation of what changed and why
+- **Key takeaways**: A brief summary of what was learned
+
+## Conventions
+
+- One topic per file
+- Use clear, descriptive filenames (e.g., `useEffect-cleanup.md`, `mobx-observables.md`)
+- Before/after code blocks should use fenced code blocks with the appropriate language tag
+- Write in first person — this is a personal learning log
